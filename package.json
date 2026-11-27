@@ -1,0 +1,30 @@
+{
+  "name": "youtube-to-article",
+  "description": "Turn a YouTube video into a readable article with Gemini",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "postinstall": "wxt prepare",
+    "compile": "tsc --noEmit",
+    "test": "vitest run",
+    "spike": "node scripts/spike-transcript.mjs"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.0",
+    "marked": "^18.3.0",
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/chrome": "^0.3.8",
+    "@types/node": "^26.6.11",
+    "fake-indexeddb": "^6.2.8",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  }
+}

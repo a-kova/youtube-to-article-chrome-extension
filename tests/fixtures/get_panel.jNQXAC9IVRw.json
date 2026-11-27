@@ -1,0 +1,536 @@
+{
+  "responseContext": {
+    "serviceTrackingParams": [
+      {
+        "service": "CSI",
+        "params": [
+          {
+            "key": "c",
+            "value": "WEB"
+          },
+          {
+            "key": "cver",
+            "value": "2.20261125.00.00"
+          },
+          {
+            "key": "yt_li",
+            "value": "0"
+          },
+          {
+            "key": "GetTimelineViewPanel_rid",
+            "value": "0x06628888b3347ee4"
+          }
+        ]
+      },
+      {
+        "service": "GFEEDBACK",
+        "params": [
+          {
+            "key": "logged_in",
+            "value": "0"
+          },
+          {
+            "key": "visitor_data",
+            "value": "Cgs5b1VvcGlsdXI1cyi8r6XYBjIKCgJVQRIEGgAgbUgBYrICCq8CQ3VBQkNBVVNrZ0VCREI2UERJQWFUU2dmQVd4MWlQNHFBWUZHZTFZNy10TlJmNGg2aUxTOW8zdDVjaUg3MXZVT202bUFxcVozVUNIdXhzcm14eVF4SEQ3MTJjS1lURk5nNmt0NXNwSG9zY0hRVkdqRHQtdkw1NklFX3QwUFk0TWszMDN6UWF5S2dQZDhpanJmd0QzMzdxR1NQSkJ3SGhZN2YyQnN5eW5GaGo2a1J0MDQyVWpNNURFMzNnbnNlMGVFY3V5RVNfNU02R0JnUUNnRk1rVUJIRmoxYWljQmVLTHYwMTBTRG02Vmxpc3ZHakF2ekVoRVg1dWlsRXVVeGdYQUNBQnRMWUxzdW9EVy1PUXFCWUM5RXdvYlpTa0k5N19vMEdhemJnem9oaWcxUGdJ"
+          }
+        ]
+      },
+      {
+        "service": "GUIDED_HELP",
+        "params": [
+          {
+            "key": "logged_in",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "service": "ECATCHER",
+        "params": [
+          {
+            "key": "client.version",
+            "value": "2.20261125"
+          },
+          {
+            "key": "client.name",
+            "value": "WEB"
+          }
+        ]
+      }
+    ],
+    "mainAppWebResponseContext": {
+      "loggedOut": true,
+      "trackingParam": "kVAfmPxhojaRT7UvHixOc1B-TDR2n7s4AtGcj8DUss4ak_RQz818U9ISv1h8brFacJ2R3UMBwOcC069TnuslLKPQSTS"
+    },
+    "responseId": "IhMIheWs-PSnmAMVLMUlBB06eAyO",
+    "webResponseContextExtensionData": {
+      "webResponseContextPreloadData": {
+        "preloadMessageNames": [
+          "engagementPanelSectionListRenderer",
+          "engagementPanelTitleHeaderRenderer",
+          "buttonRenderer",
+          "sectionListRenderer",
+          "itemSectionRenderer",
+          "macroMarkersPanelItemViewModel",
+          "timelineChapterViewModel",
+          "timelineItemViewModel",
+          "transcriptSegmentViewModel",
+          "searchInputViewModel"
+        ]
+      },
+      "hasDecorated": true
+    }
+  },
+  "content": {
+    "engagementPanelSectionListRenderer": {
+      "header": {
+        "engagementPanelTitleHeaderRenderer": {
+          "title": {
+            "runs": [
+              {
+                "text": "Transcript"
+              }
+            ]
+          },
+          "visibilityButton": {
+            "buttonRenderer": {
+              "icon": {
+                "iconType": "CLOSE"
+              },
+              "trackingParams": "CAgQ8FsiEwiF5az49KeYAxUsxSUEHTp4DI4=",
+              "accessibilityData": {
+                "accessibilityData": {
+                  "label": "Close"
+                }
+              },
+              "command": {
+                "clickTrackingParams": "CAgQ8FsiEwiF5az49KeYAxUsxSUEHTp4DI7KAQT9pOGh",
+                "hideEngagementPanelEndpoint": {
+                  "identifier": {
+                    "tag": "PAmodern_transcript_view"
+                  }
+                }
+              }
+            }
+          },
+          "trackingParams": "CAEQ040EIhMIheWs-PSnmAMVLMUlBB06eAyO"
+        }
+      },
+      "content": {
+        "sectionListRenderer": {
+          "contents": [
+            {
+              "itemSectionRenderer": {
+                "contents": [
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:01",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "All right, so here we are, in front of the elephants the cool thing about these guys is that they have really...",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:01",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 112,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558195657,
+                                  "textSecondary": 4282009198
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725967817,
+                                  "textSecondary": 4289509341
+                                },
+                                "timestampA11yLabel": "1 second"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 1,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAcQuy8YACITCIXlrPj0p5gDFSzFJQQdOngMjsoBBP2k4aE=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=jNQXAC9IVRw&t=1s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "jNQXAC9IVRw",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 1
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "trackingParams": "CAcQuy8YACITCIXlrPj0p5gDFSzFJQQdOngMjg==",
+                "header": {
+                  "macroMarkersPanelItemViewModel": {
+                    "item": {
+                      "timelineChapterViewModel": {
+                        "title": "Chapter 1: Intro",
+                        "style": "TIMELINE_VIEW_STYLE_MODERN",
+                        "index": 0
+                      }
+                    },
+                    "index": 0,
+                    "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                    "panelId": "PAmodern_transcript_view",
+                    "onTap": {
+                      "innertubeCommand": {
+                        "clickTrackingParams": "CAcQuy8YACITCIXlrPj0p5gDFSzFJQQdOngMjsoBBP2k4aE=",
+                        "commandMetadata": {
+                          "webCommandMetadata": {
+                            "url": "/watch?v=jNQXAC9IVRw",
+                            "webPageType": "WEB_PAGE_TYPE_WATCH",
+                            "rootVe": 3832
+                          }
+                        },
+                        "watchEndpoint": {
+                          "videoId": "jNQXAC9IVRw",
+                          "continuePlayback": true,
+                          "startTimeSeconds": 0
+                        }
+                      }
+                    }
+                  }
+                },
+                "sectionIdentifier": "timeline_view_section0"
+              }
+            },
+            {
+              "itemSectionRenderer": {
+                "contents": [
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:07",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "really really long trunks and that's cool (baaaaaaaaaaahhh!!)",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:07",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 61,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558195657,
+                                  "textSecondary": 4282009198
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725967817,
+                                  "textSecondary": 4289509341
+                                },
+                                "timestampA11yLabel": "7 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 3,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAYQuy8YASITCIXlrPj0p5gDFSzFJQQdOngMjsoBBP2k4aE=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=jNQXAC9IVRw&t=7s&pp=0gcJCUEAhQB8QzpG",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "jNQXAC9IVRw",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 7,
+                            "playerParams": "0gcJCUEAhQB8QzpG"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:16",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "and that's pretty much all there is to say",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:16",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 42,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558195657,
+                                  "textSecondary": 4282009198
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725967817,
+                                  "textSecondary": 4289509341
+                                },
+                                "timestampA11yLabel": "16 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 4,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAYQuy8YASITCIXlrPj0p5gDFSzFJQQdOngMjsoBBP2k4aE=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=jNQXAC9IVRw&t=16s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "jNQXAC9IVRw",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 16
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "trackingParams": "CAYQuy8YASITCIXlrPj0p5gDFSzFJQQdOngMjg==",
+                "header": {
+                  "macroMarkersPanelItemViewModel": {
+                    "item": {
+                      "timelineChapterViewModel": {
+                        "title": "Chapter 2: The cool thing",
+                        "style": "TIMELINE_VIEW_STYLE_MODERN",
+                        "index": 0
+                      }
+                    },
+                    "index": 2,
+                    "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                    "panelId": "PAmodern_transcript_view",
+                    "onTap": {
+                      "innertubeCommand": {
+                        "clickTrackingParams": "CAYQuy8YASITCIXlrPj0p5gDFSzFJQQdOngMjsoBBP2k4aE=",
+                        "commandMetadata": {
+                          "webCommandMetadata": {
+                            "url": "/watch?v=jNQXAC9IVRw&t=5s&pp=0gcJCUEAhQB8QzpG",
+                            "webPageType": "WEB_PAGE_TYPE_WATCH",
+                            "rootVe": 3832
+                          }
+                        },
+                        "watchEndpoint": {
+                          "videoId": "jNQXAC9IVRw",
+                          "continuePlayback": true,
+                          "startTimeSeconds": 5,
+                          "playerParams": "0gcJCUEAhQB8QzpG"
+                        }
+                      }
+                    }
+                  }
+                },
+                "sectionIdentifier": "timeline_view_section1"
+              }
+            }
+          ],
+          "trackingParams": "CAIQui8iEwiF5az49KeYAxUsxSUEHTp4DI4=",
+          "header": {
+            "searchInputViewModel": {
+              "placeholderText": "Search transcript",
+              "isFocused": false,
+              "onInputAction": {
+                "command": {
+                  "innertubeCommand": {
+                    "clickTrackingParams": "CAQQq9oHIhMIheWs-PSnmAMVLMUlBB06eAyOygEE_aThoQ==",
+                    "continuationCommand": {
+                      "token": "kta-ngs-EhhQQW1vZGVybl90cmFuc2NyaXB0X3ZpZXcaInFna1VDZ3RxVGxGWVFVTTVTVlpTZHhnQk1nTXVaVzQlM0Q%3D",
+                      "request": "CONTINUATION_REQUEST_TYPE_GET_PANEL"
+                    }
+                  }
+                }
+              },
+              "formSchema": {
+                "id": "timeline_search_input_form_id"
+              },
+              "clearButtonA11yLabel": "Clear",
+              "backgroundStyle": "SEARCH_INPUT_BACKGROUND_STYLE_EP",
+              "rendererContext": {
+                "loggingContext": {
+                  "loggingDirectives": {
+                    "trackingParams": "CAQQq9oHIhMIheWs-PSnmAMVLMUlBB06eAyO",
+                    "visibility": {
+                      "types": "12"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "hideBottomSeparator": true,
+          "targetId": "PAmodern_transcript_view",
+          "floatingPillRenderers": {
+            "buttonRenderer": {
+              "buttonRenderer": {
+                "style": "STYLE_MONO_FILLED",
+                "size": "SIZE_DEFAULT",
+                "isDisabled": false,
+                "text": {
+                  "simpleText": "Sync to video time"
+                },
+                "trackingParams": "CAMQ8FsiEwiF5az49KeYAxUsxSUEHTp4DI4=",
+                "accessibilityData": {
+                  "accessibilityData": {
+                    "label": "Sync to video time"
+                  }
+                }
+              }
+            },
+            "floatingPillType": "FLOATING_PILL_TYPE_MODERN_TRANSCRIPT"
+          },
+          "syncModelEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+          "selectedItemAlignmentPercentOffset": 0.1,
+          "webComponentHint": {
+            "componentVersion": "WEB_COMPONENT_VERSION_SHARED"
+          },
+          "headerStyle": "SECTION_LIST_HEADER_STYLE_STICKY"
+        }
+      },
+      "veType": 297672,
+      "disablePullRefresh": true,
+      "onShowCommands": [
+        {
+          "clickTrackingParams": "CAEQ040EIhMIheWs-PSnmAMVLMUlBB06eAyOygEE_aThoQ==",
+          "updateTimedMarkersSyncObserverCommand": {
+            "isEnabled": true,
+            "timedSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+            "panelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB"
+          }
+        }
+      ],
+      "continuationService": "ENGAGEMENT_PANEL_CONTINUATION_SERVICE_PANEL",
+      "onCloseCommand": {
+        "clickTrackingParams": "CAEQ040EIhMIheWs-PSnmAMVLMUlBB06eAyOygEE_aThoQ==",
+        "updateTimedMarkersSyncObserverCommand": {
+          "isEnabled": false,
+          "timedSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+          "panelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB"
+        }
+      },
+      "identifier": {
+        "surface": "ENGAGEMENT_PANEL_SURFACE_WATCH",
+        "tag": "PAmodern_transcript_view"
+      },
+      "onDestroyCommand": {
+        "clickTrackingParams": "CAEQ040EIhMIheWs-PSnmAMVLMUlBB06eAyOygEE_aThoQ==",
+        "updateTimedMarkersSyncObserverCommand": {
+          "isEnabled": false,
+          "timedSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+          "panelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB"
+        }
+      },
+      "loggingDirectives": {
+        "trackingParams": "CAEQ040EIhMIheWs-PSnmAMVLMUlBB06eAyO",
+        "visibility": {
+          "types": "12"
+        }
+      }
+    }
+  },
+  "trackingParams": "CAAQzP0HIhMIheWs-PSnmAMVLMUlBB06eAyOygEE_aThoQ==",
+  "frameworkUpdates": {
+    "entityBatchUpdate": {
+      "mutations": [
+        {
+          "entityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+          "type": "ENTITY_MUTATION_TYPE_REPLACE",
+          "payload": {
+            "timedMarkersListSyncEntity": {
+              "key": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+              "timedListData": {
+                "sections": [
+                  {
+                    "sectionId": "timeline_view_section0",
+                    "timedSyncDataList": [
+                      {
+                        "videoTimeMs": "0",
+                        "syncItemId": "timeline_view_sync_item0_0"
+                      },
+                      {
+                        "videoTimeMs": "1000",
+                        "syncItemId": "timeline_view_sync_item0_1",
+                        "endTimeMs": "7974"
+                      }
+                    ]
+                  },
+                  {
+                    "sectionId": "timeline_view_section1",
+                    "timedSyncDataList": [
+                      {
+                        "videoTimeMs": "5000",
+                        "syncItemId": "timeline_view_sync_item1_0"
+                      },
+                      {
+                        "videoTimeMs": "7000",
+                        "syncItemId": "timeline_view_sync_item1_1",
+                        "endTimeMs": "15733"
+                      },
+                      {
+                        "videoTimeMs": "16000",
+                        "syncItemId": "timeline_view_sync_item1_2",
+                        "endTimeMs": "18881"
+                      }
+                    ]
+                  },
+                  {
+                    "sectionId": "timeline_view_section2",
+                    "timedSyncDataList": [
+                      {
+                        "videoTimeMs": "17000",
+                        "syncItemId": "timeline_view_sync_item2_0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "entityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+          "type": "ENTITY_MUTATION_TYPE_REPLACE",
+          "payload": {
+            "markersEngagementPanelSyncEntity": {
+              "key": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+              "panelId": "PAmodern_transcript_view",
+              "syncEnabled": true
+            }
+          }
+        }
+      ],
+      "timestamp": {
+        "seconds": "1795774397",
+        "nanos": 246144331
+      }
+    }
+  }
+}

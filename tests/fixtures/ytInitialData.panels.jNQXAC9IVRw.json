@@ -1,0 +1,121 @@
+{
+  "engagementPanels": [
+    {
+      "engagementPanelSectionListRenderer": {
+        "panelIdentifier": "engagement-panel-searchable-transcript",
+        "header": {
+          "engagementPanelTitleHeaderRenderer": {
+            "title": {
+              "runs": [
+                {
+                  "text": "Transcript"
+                }
+              ]
+            },
+            "menu": {
+              "menuRenderer": {
+                "items": [
+                  {
+                    "menuServiceItemRenderer": {
+                      "text": {
+                        "runs": [
+                          {
+                            "text": "Toggle timestamps"
+                          }
+                        ]
+                      },
+                      "serviceEndpoint": {
+                        "clickTrackingParams": "CBMQ040EGAkiEwid7If49KeYAxVryzsCHVKQNK7KAQT9pOGh",
+                        "commandMetadata": {
+                          "webCommandMetadata": {
+                            "sendPost": true
+                          }
+                        },
+                        "signalServiceEndpoint": {
+                          "signal": "CLIENT_SIGNAL",
+                          "actions": [
+                            {
+                              "clickTrackingParams": "CBMQ040EGAkiEwid7If49KeYAxVryzsCHVKQNK7KAQT9pOGh",
+                              "signalAction": {
+                                "signal": "TOGGLE_TRANSCRIPT_TIMESTAMPS"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "trackingParams": "CBMQ040EGAkiEwid7If49KeYAxVryzsCHVKQNK4="
+                    }
+                  }
+                ],
+                "trackingParams": "CBMQ040EGAkiEwid7If49KeYAxVryzsCHVKQNK4=",
+                "accessibility": {
+                  "accessibilityData": {
+                    "label": "More actions"
+                  }
+                }
+              }
+            },
+            "visibilityButton": {
+              "buttonRenderer": {
+                "icon": {
+                  "iconType": "CLOSE"
+                },
+                "accessibility": {
+                  "label": "Close transcript"
+                },
+                "trackingParams": "CBQQ8FsiEwid7If49KeYAxVryzsCHVKQNK4=",
+                "accessibilityData": {
+                  "accessibilityData": {
+                    "label": "Close transcript"
+                  }
+                },
+                "command": {
+                  "clickTrackingParams": "CBQQ8FsiEwid7If49KeYAxVryzsCHVKQNK7KAQT9pOGh",
+                  "changeEngagementPanelVisibilityAction": {
+                    "targetId": "engagement-panel-searchable-transcript",
+                    "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+                  }
+                }
+              }
+            },
+            "trackingParams": "CBMQ040EGAkiEwid7If49KeYAxVryzsCHVKQNK4="
+          }
+        },
+        "content": {
+          "continuationItemRenderer": {
+            "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+            "continuationEndpoint": {
+              "clickTrackingParams": "CBMQ040EGAkiEwid7If49KeYAxVryzsCHVKQNK7KAQT9pOGh",
+              "commandMetadata": {
+                "webCommandMetadata": {
+                  "sendPost": true,
+                  "apiUrl": "/youtubei/v1/get_transcript"
+                }
+              },
+              "getTranscriptEndpoint": {
+                "params": "CgtqTlFYQUM5SVZSdxIOQ2dBU0FtVnVHZ0ElM0QYASozZW5nYWdlbWVudC1wYW5lbC1zZWFyY2hhYmxlLXRyYW5zY3JpcHQtc2VhcmNoLXBhbmVsMAE4AUAB"
+              }
+            }
+          }
+        },
+        "veType": 126250,
+        "targetId": "engagement-panel-searchable-transcript",
+        "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN",
+        "onShowCommands": [
+          {
+            "clickTrackingParams": "CBMQ040EGAkiEwid7If49KeYAxVryzsCHVKQNK7KAQT9pOGh",
+            "scrollToEngagementPanelCommand": {
+              "targetId": "engagement-panel-searchable-transcript"
+            }
+          }
+        ],
+        "loggingDirectives": {
+          "trackingParams": "CBMQ040EGAkiEwid7If49KeYAxVryzsCHVKQNK4=",
+          "visibility": {
+            "types": "12"
+          }
+        }
+      }
+    }
+  ]
+}

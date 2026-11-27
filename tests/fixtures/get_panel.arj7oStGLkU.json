@@ -1,0 +1,2830 @@
+{
+  "responseContext": {
+    "serviceTrackingParams": [
+      {
+        "service": "CSI",
+        "params": [
+          {
+            "key": "c",
+            "value": "WEB"
+          },
+          {
+            "key": "cver",
+            "value": "2.20261125.00.00"
+          },
+          {
+            "key": "yt_li",
+            "value": "0"
+          },
+          {
+            "key": "GetTimelineViewPanel_rid",
+            "value": "0x4dcf293e182bc4cd"
+          }
+        ]
+      },
+      {
+        "service": "GFEEDBACK",
+        "params": [
+          {
+            "key": "logged_in",
+            "value": "0"
+          },
+          {
+            "key": "visitor_data",
+            "value": "CgtIZnZEeEQyU0RNWSi7r6XYBjIKCgJVQRIEGgAgFkgBYqsCCqgCQ3RzQkNBVVNqUUVCREI2UEREQ2FsZEZhZDJuRl9iR2NXWTNSRlk0U2VvVDA3ckpHNDNlcTZuc0ZDUVpnLTcybVc5Tlp6aTRtUlhJNXduNEd3N01wYlAwVmNVZFlreURjWDBmMWx3VXotTFdLdlVIVWNjSUlDV3ZMQmVleHBtVTE3UjhsbXU4Vmdua3E2M011S29va3NOMmRzVENHSW83bG5ocC1Uemh6QkJJSFBuWjdGTnJTWEVEa3VKN2RHQk5lbl9qUHVSc29CVEpGQVJ4WTlXcXg2ZnRJc1o3Wkg4Z2VvLWFtc3dfQW1pWEkzYmlteUpHWDlKSThHZldIRFRKekFGdFNiLXlxdkdnT1FlVEluMW5PeFhSLXpIMGJGbmNEY2t2TllvZ08%3D"
+          }
+        ]
+      },
+      {
+        "service": "GUIDED_HELP",
+        "params": [
+          {
+            "key": "logged_in",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "service": "ECATCHER",
+        "params": [
+          {
+            "key": "client.version",
+            "value": "2.20261125"
+          },
+          {
+            "key": "client.name",
+            "value": "WEB"
+          }
+        ]
+      }
+    ],
+    "mainAppWebResponseContext": {
+      "loggedOut": true,
+      "trackingParam": "kVAfmPxhojaRvEYKT1aZQPVVfUW5PAks4MHgeS9K3ucdbxOptSvwr9LPenbYarFacJ2R3UMBwOcC069TnuslLKPQSTS"
+    },
+    "responseId": "IhMI4Lv09_SnmAMVR1rnBB1KxQev",
+    "webResponseContextExtensionData": {
+      "webResponseContextPreloadData": {
+        "preloadMessageNames": [
+          "engagementPanelSectionListRenderer",
+          "engagementPanelTitleHeaderRenderer",
+          "buttonRenderer",
+          "sectionListRenderer",
+          "itemSectionRenderer",
+          "macroMarkersPanelItemViewModel",
+          "timelineChapterViewModel",
+          "timelineItemViewModel",
+          "transcriptSegmentViewModel",
+          "searchInputViewModel"
+        ]
+      },
+      "hasDecorated": true
+    }
+  },
+  "content": {
+    "engagementPanelSectionListRenderer": {
+      "header": {
+        "engagementPanelTitleHeaderRenderer": {
+          "title": {
+            "runs": [
+              {
+                "text": "Transcript"
+              }
+            ]
+          },
+          "visibilityButton": {
+            "buttonRenderer": {
+              "icon": {
+                "iconType": "CLOSE"
+              },
+              "trackingParams": "CAsQ8FsiEwjgu_T39KeYAxVHWucEHUrFB68=",
+              "accessibilityData": {
+                "accessibilityData": {
+                  "label": "Close"
+                }
+              },
+              "command": {
+                "clickTrackingParams": "CAsQ8FsiEwjgu_T39KeYAxVHWucEHUrFB6_KAQRh5gB7",
+                "hideEngagementPanelEndpoint": {
+                  "identifier": {
+                    "tag": "PAmodern_transcript_view"
+                  }
+                }
+              }
+            }
+          },
+          "trackingParams": "CAEQ040EIhMI4Lv09_SnmAMVR1rnBB1KxQev"
+        }
+      },
+      "content": {
+        "sectionListRenderer": {
+          "contents": [
+            {
+              "itemSectionRenderer": {
+                "contents": [
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:12",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "So in college, I was a government major, which means I had to write a lot of papers.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:12",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 84,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "12 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 1,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=12s&pp=0gcJCUEAhQB8QzpG",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 12,
+                            "playerParams": "0gcJCUEAhQB8QzpG"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:19",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "Now, when a normal student writes a paper, they might spread the work out a little like this.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:19",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 93,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "19 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 2,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=19s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 19
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:23",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "So, you know -- (Laughter) you get started maybe a little slowly, but you get enough done in the first week that, with some heavier days later on, everything gets done, things stay civil.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:23",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 187,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "23 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 3,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=23s&pp=0gcJCUEAhQB8QzpG",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 23,
+                            "playerParams": "0gcJCUEAhQB8QzpG"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:34",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "(Laughter) And I would want to do that like that. That would be the plan.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:34",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 73,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "34 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 4,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=34s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 34
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:39",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "I would have it all ready to go, but then, actually, the paper would come along, and then I would kind of do this.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:39",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 114,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "39 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 5,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=39s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 39
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:46",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "(Laughter) And that would happen every single paper.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:46",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 52,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "46 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 6,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=46s&pp=0gcJCUEAhQB8QzpG",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 46,
+                            "playerParams": "0gcJCUEAhQB8QzpG"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:51",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "But then came my 90-page senior thesis, a paper you're supposed to spend a year on.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:51",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 83,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "51 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 7,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=51s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 51
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "0:57",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "And I knew for a paper like that, my normal work flow was not an option. It was way too big a project.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "0:57",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 102,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "57 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 8,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=57s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 57
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "1:02",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "So I planned things out, and I decided I kind of had to go something like this. This is how the year would go.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "1:02",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 110,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "1 minute, 2 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 9,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=62s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 62
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "1:09",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "So I'd start off light, and I'd bump it up in the middle months, and then at the end, I would kick it up into high gear just like a little staircase.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "1:09",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 149,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "1 minute, 9 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 10,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=69s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 69
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "1:17",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "How hard could it be to walk up the stairs? No big deal, right? But then, the funniest thing happened. Those first few months?",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "1:17",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 126,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "1 minute, 17 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 11,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=77s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 77
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "1:26",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "They came and went, and I couldn't quite do stuff. So we had an awesome new revised plan.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "1:26",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 89,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "1 minute, 26 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 12,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=86s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 86
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "1:31",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "(Laughter) And then -- (Laughter) But then those middle months actually went by,",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "1:31",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 80,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "1 minute, 31 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 13,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=91s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 91
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "1:38",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "and I didn't really write words, and so we were here.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "1:38",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 53,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "1 minute, 38 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 14,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=98s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 98
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "1:43",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "And then two months turned into one month, which turned into two weeks.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "1:43",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 71,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "1 minute, 43 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 15,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=103s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 103
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "1:47",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "And one day I woke up with three days until the deadline, still not having written a word,",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "1:47",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 90,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "1 minute, 47 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 16,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=107s&pp=0gcJCUEAhQB8QzpG",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 107,
+                            "playerParams": "0gcJCUEAhQB8QzpG"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "1:55",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "and so I did the only thing I could: I wrote 90 pages over 72 hours, pulling not one but two all-nighters --",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "1:55",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 108,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "1 minute, 55 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 17,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=115s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 115
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "2:02",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "humans are not supposed to pull two all-nighters -- sprinted across campus, dove in slow motion, and got it in just at the deadline.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "2:02",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 132,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "2 minutes, 2 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 18,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=122s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 122
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "2:11",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "I thought that was the end of everything.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "2:11",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 41,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "2 minutes, 11 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 19,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=131s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 131
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "2:14",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "But a week later I get a call, and it's the school.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "2:14",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 51,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "2 minutes, 14 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 20,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=134s&pp=0gcJCUEAhQB8QzpG",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 134,
+                            "playerParams": "0gcJCUEAhQB8QzpG"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "2:17",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "And they say, \"Is this Tim Urban?\" And I say, \"Yeah.\" And they say, \"We need to talk about your thesis.\" And I say, \"OK.\" And they say,",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "2:17",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 135,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "2 minutes, 17 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 21,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=137s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 137
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "2:27",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "\"It's the best one we've ever seen.\" (Laughter) (Applause) That did not happen.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "2:27",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 79,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "2 minutes, 27 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 22,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=147s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 147
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "2:38",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "(Laughter) It was a very, very bad thesis.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "2:38",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 42,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "2 minutes, 38 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 23,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=158s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 158
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "2:43",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "(Laughter) I just wanted to enjoy that one moment when all of you thought, \"This guy is amazing!\"",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "2:43",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 97,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "2 minutes, 43 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 24,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=163s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 163
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "2:51",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "(Laughter) No, no, it was very, very bad. Anyway, today I'm a writer-blogger guy.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "2:51",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 81,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "2 minutes, 51 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 25,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=171s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 171
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "trackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHrw==",
+                "header": {
+                  "macroMarkersPanelItemViewModel": {
+                    "item": {
+                      "timelineChapterViewModel": {
+                        "title": "Chapter 1: My procrastination journey",
+                        "style": "TIMELINE_VIEW_STYLE_MODERN",
+                        "index": 0
+                      }
+                    },
+                    "index": 0,
+                    "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                    "panelId": "PAmodern_transcript_view",
+                    "onTap": {
+                      "innertubeCommand": {
+                        "clickTrackingParams": "CAoQuy8YACITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                        "commandMetadata": {
+                          "webCommandMetadata": {
+                            "url": "/watch?v=arj7oStGLkU",
+                            "webPageType": "WEB_PAGE_TYPE_WATCH",
+                            "rootVe": 3832
+                          }
+                        },
+                        "watchEndpoint": {
+                          "videoId": "arj7oStGLkU",
+                          "continuePlayback": true,
+                          "startTimeSeconds": 0
+                        }
+                      }
+                    }
+                  }
+                },
+                "sectionIdentifier": "timeline_view_section0"
+              }
+            },
+            {
+              "itemSectionRenderer": {
+                "contents": [
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "2:58",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "I write the blog Wait But Why. And a couple of years ago, I decided to write about procrastination.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "2:58",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 99,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "2 minutes, 58 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 27,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=178s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 178
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "3:04",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "My behavior has always perplexed the non-procrastinators around me, and I wanted to explain to the non-procrastinators of the world",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "3:04",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 131,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "3 minutes, 4 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 28,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=184s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 184
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "3:11",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "what goes on in the heads of procrastinators, and why we are the way we are.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "3:11",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 76,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "3 minutes, 11 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 29,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=191s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 191
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "3:14",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "Now, I had a hypothesis that the brains of procrastinators were actually different than the brains of other people.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "3:14",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 115,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "3 minutes, 14 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 30,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=194s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 194
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "3:21",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "And to test this, I found an MRI lab that actually let me scan both my brain and the brain of a proven non-procrastinator, so I could compare them.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "3:21",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 147,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "3 minutes, 21 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 31,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=201s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 201
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "3:30",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "I actually brought them here to show you today. I want you to take a look carefully to see if you can notice a difference.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "3:30",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 122,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "3 minutes, 30 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 32,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=210s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 210
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "3:36",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "I know that if you're not a trained brain expert, it's not that obvious, but just take a look, OK? So here's the brain of a non-procrastinator.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "3:36",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 143,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "3 minutes, 36 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 33,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=216s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 216
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "3:43",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "(Laughter) Now ... here's my brain.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "3:43",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 35,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "3 minutes, 43 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 34,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=223s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 223
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "3:50",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "(Laughter) There is a difference.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "3:50",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 33,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "3 minutes, 50 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 35,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=230s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 230
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "3:57",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "Both brains have a Rational Decision-Maker in them, but the procrastinator's brain also has an Instant Gratification Monkey.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "3:57",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 124,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "3 minutes, 57 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 36,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=237s",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 237
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "macroMarkersPanelItemViewModel": {
+                      "item": {
+                        "timelineItemViewModel": {
+                          "timestamp": "4:05",
+                          "contentItems": [
+                            {
+                              "transcriptSegmentViewModel": {
+                                "simpleText": "Now, what does this mean for the procrastinator? Well, it means everything's fine until this happens.",
+                                "style": "TIMELINE_VIEW_STYLE_MODERN_INLINE_TIMESTAMPS",
+                                "timestamp": "4:05",
+                                "timestampUtf16Length": 4,
+                                "textUtf16Length": 101,
+                                "accessibilityHint": "Double tap to skip to this point in the video.",
+                                "lightThemeColorPalette": {
+                                  "additiveBackground": 558202057,
+                                  "textSecondary": 4282011758
+                                },
+                                "darkThemeColorPalette": {
+                                  "additiveBackground": 725974217,
+                                  "textSecondary": 4289511645
+                                },
+                                "timestampA11yLabel": "4 minutes, 5 seconds"
+                              }
+                            }
+                          ],
+                          "style": "TIMELINE_VIEW_STYLE_MODERN"
+                        }
+                      },
+                      "index": 37,
+                      "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                      "panelId": "PAmodern_transcript_view",
+                      "onTap": {
+                        "innertubeCommand": {
+                          "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "/watch?v=arj7oStGLkU&t=245s&pp=0gcJCUEAhQB8QzpG",
+                              "webPageType": "WEB_PAGE_TYPE_WATCH",
+                              "rootVe": 3832
+                            }
+                          },
+                          "watchEndpoint": {
+                            "videoId": "arj7oStGLkU",
+                            "continuePlayback": true,
+                            "startTimeSeconds": 245,
+                            "playerParams": "0gcJCUEAhQB8QzpG"
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "trackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHrw==",
+                "header": {
+                  "macroMarkersPanelItemViewModel": {
+                    "item": {
+                      "timelineChapterViewModel": {
+                        "title": "Chapter 2: The procrastinator's brain",
+                        "style": "TIMELINE_VIEW_STYLE_MODERN",
+                        "index": 0
+                      }
+                    },
+                    "index": 26,
+                    "markersEngagementPanelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+                    "panelId": "PAmodern_transcript_view",
+                    "onTap": {
+                      "innertubeCommand": {
+                        "clickTrackingParams": "CAkQuy8YASITCOC79Pf0p5gDFUda5wQdSsUHr8oBBGHmAHs=",
+                        "commandMetadata": {
+                          "webCommandMetadata": {
+                            "url": "/watch?v=arj7oStGLkU&t=176s",
+                            "webPageType": "WEB_PAGE_TYPE_WATCH",
+                            "rootVe": 3832
+                          }
+                        },
+                        "watchEndpoint": {
+                          "videoId": "arj7oStGLkU",
+                          "continuePlayback": true,
+                          "startTimeSeconds": 176
+                        }
+                      }
+                    }
+                  }
+                },
+                "sectionIdentifier": "timeline_view_section1"
+              }
+            }
+          ],
+          "trackingParams": "CAIQui8iEwjgu_T39KeYAxVHWucEHUrFB68=",
+          "header": {
+            "searchInputViewModel": {
+              "placeholderText": "Search transcript",
+              "isFocused": false,
+              "onInputAction": {
+                "command": {
+                  "innertubeCommand": {
+                    "clickTrackingParams": "CAQQq9oHIhMI4Lv09_SnmAMVR1rnBB1KxQevygEEYeYAew==",
+                    "continuationCommand": {
+                      "token": "kta-ngs-EhhQQW1vZGVybl90cmFuc2NyaXB0X3ZpZXcaInFna1VDZ3RoY21vM2IxTjBSMHhyVlJnQk1nTXVaVzQlM0Q%3D",
+                      "request": "CONTINUATION_REQUEST_TYPE_GET_PANEL"
+                    }
+                  }
+                }
+              },
+              "formSchema": {
+                "id": "timeline_search_input_form_id"
+              },
+              "clearButtonA11yLabel": "Clear",
+              "backgroundStyle": "SEARCH_INPUT_BACKGROUND_STYLE_EP",
+              "rendererContext": {
+                "loggingContext": {
+                  "loggingDirectives": {
+                    "trackingParams": "CAQQq9oHIhMI4Lv09_SnmAMVR1rnBB1KxQev",
+                    "visibility": {
+                      "types": "12"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "hideBottomSeparator": true,
+          "targetId": "PAmodern_transcript_view",
+          "floatingPillRenderers": {
+            "buttonRenderer": {
+              "buttonRenderer": {
+                "style": "STYLE_MONO_FILLED",
+                "size": "SIZE_DEFAULT",
+                "isDisabled": false,
+                "text": {
+                  "simpleText": "Sync to video time"
+                },
+                "trackingParams": "CAMQ8FsiEwjgu_T39KeYAxVHWucEHUrFB68=",
+                "accessibilityData": {
+                  "accessibilityData": {
+                    "label": "Sync to video time"
+                  }
+                }
+              }
+            },
+            "floatingPillType": "FLOATING_PILL_TYPE_MODERN_TRANSCRIPT"
+          },
+          "syncModelEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+          "selectedItemAlignmentPercentOffset": 0.1,
+          "webComponentHint": {
+            "componentVersion": "WEB_COMPONENT_VERSION_SHARED"
+          },
+          "headerStyle": "SECTION_LIST_HEADER_STYLE_STICKY"
+        }
+      },
+      "veType": 297672,
+      "disablePullRefresh": true,
+      "onShowCommands": [
+        {
+          "clickTrackingParams": "CAEQ040EIhMI4Lv09_SnmAMVR1rnBB1KxQevygEEYeYAew==",
+          "updateTimedMarkersSyncObserverCommand": {
+            "isEnabled": true,
+            "timedSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+            "panelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB"
+          }
+        }
+      ],
+      "continuationService": "ENGAGEMENT_PANEL_CONTINUATION_SERVICE_PANEL",
+      "onCloseCommand": {
+        "clickTrackingParams": "CAEQ040EIhMI4Lv09_SnmAMVR1rnBB1KxQevygEEYeYAew==",
+        "updateTimedMarkersSyncObserverCommand": {
+          "isEnabled": false,
+          "timedSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+          "panelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB"
+        }
+      },
+      "identifier": {
+        "surface": "ENGAGEMENT_PANEL_SURFACE_WATCH",
+        "tag": "PAmodern_transcript_view"
+      },
+      "onDestroyCommand": {
+        "clickTrackingParams": "CAEQ040EIhMI4Lv09_SnmAMVR1rnBB1KxQevygEEYeYAew==",
+        "updateTimedMarkersSyncObserverCommand": {
+          "isEnabled": false,
+          "timedSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+          "panelSyncEntityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB"
+        }
+      },
+      "loggingDirectives": {
+        "trackingParams": "CAEQ040EIhMI4Lv09_SnmAMVR1rnBB1KxQev",
+        "visibility": {
+          "types": "12"
+        }
+      }
+    }
+  },
+  "trackingParams": "CAAQzP0HIhMI4Lv09_SnmAMVR1rnBB1KxQevygEEYeYAew==",
+  "frameworkUpdates": {
+    "entityBatchUpdate": {
+      "mutations": [
+        {
+          "entityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+          "type": "ENTITY_MUTATION_TYPE_REPLACE",
+          "payload": {
+            "timedMarkersListSyncEntity": {
+              "key": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSD-ASgB",
+              "timedListData": {
+                "sections": [
+                  {
+                    "sectionId": "timeline_view_section0",
+                    "timedSyncDataList": [
+                      {
+                        "videoTimeMs": "0",
+                        "syncItemId": "timeline_view_sync_item0_0"
+                      },
+                      {
+                        "videoTimeMs": "12000",
+                        "syncItemId": "timeline_view_sync_item0_1",
+                        "endTimeMs": "19399"
+                      },
+                      {
+                        "videoTimeMs": "19000",
+                        "syncItemId": "timeline_view_sync_item0_2",
+                        "endTimeMs": "23868"
+                      },
+                      {
+                        "videoTimeMs": "23000",
+                        "syncItemId": "timeline_view_sync_item0_3",
+                        "endTimeMs": "34603"
+                      },
+                      {
+                        "videoTimeMs": "34000",
+                        "syncItemId": "timeline_view_sync_item0_4",
+                        "endTimeMs": "39342"
+                      },
+                      {
+                        "videoTimeMs": "39000",
+                        "syncItemId": "timeline_view_sync_item0_5",
+                        "endTimeMs": "46339"
+                      },
+                      {
+                        "videoTimeMs": "46000",
+                        "syncItemId": "timeline_view_sync_item0_6",
+                        "endTimeMs": "50900"
+                      },
+                      {
+                        "videoTimeMs": "51000",
+                        "syncItemId": "timeline_view_sync_item0_7",
+                        "endTimeMs": "57831"
+                      },
+                      {
+                        "videoTimeMs": "57000",
+                        "syncItemId": "timeline_view_sync_item0_8",
+                        "endTimeMs": "62899"
+                      },
+                      {
+                        "videoTimeMs": "62000",
+                        "syncItemId": "timeline_view_sync_item0_9",
+                        "endTimeMs": "69233"
+                      },
+                      {
+                        "videoTimeMs": "69000",
+                        "syncItemId": "timeline_view_sync_item0_10",
+                        "endTimeMs": "77679"
+                      },
+                      {
+                        "videoTimeMs": "77000",
+                        "syncItemId": "timeline_view_sync_item0_11",
+                        "endTimeMs": "86235"
+                      },
+                      {
+                        "videoTimeMs": "86000",
+                        "syncItemId": "timeline_view_sync_item0_12",
+                        "endTimeMs": "91440"
+                      },
+                      {
+                        "videoTimeMs": "91000",
+                        "syncItemId": "timeline_view_sync_item0_13",
+                        "endTimeMs": "98528"
+                      },
+                      {
+                        "videoTimeMs": "98000",
+                        "syncItemId": "timeline_view_sync_item0_14",
+                        "endTimeMs": "102593"
+                      },
+                      {
+                        "videoTimeMs": "103000",
+                        "syncItemId": "timeline_view_sync_item0_15",
+                        "endTimeMs": "107725"
+                      },
+                      {
+                        "videoTimeMs": "107000",
+                        "syncItemId": "timeline_view_sync_item0_16",
+                        "endTimeMs": "115433"
+                      },
+                      {
+                        "videoTimeMs": "115000",
+                        "syncItemId": "timeline_view_sync_item0_17",
+                        "endTimeMs": "122447"
+                      },
+                      {
+                        "videoTimeMs": "122000",
+                        "syncItemId": "timeline_view_sync_item0_18",
+                        "endTimeMs": "131956"
+                      },
+                      {
+                        "videoTimeMs": "131000",
+                        "syncItemId": "timeline_view_sync_item0_19",
+                        "endTimeMs": "134004"
+                      },
+                      {
+                        "videoTimeMs": "134000",
+                        "syncItemId": "timeline_view_sync_item0_20",
+                        "endTimeMs": "137097"
+                      },
+                      {
+                        "videoTimeMs": "137000",
+                        "syncItemId": "timeline_view_sync_item0_21",
+                        "endTimeMs": "146690"
+                      },
+                      {
+                        "videoTimeMs": "147000",
+                        "syncItemId": "timeline_view_sync_item0_22",
+                        "endTimeMs": "158247"
+                      },
+                      {
+                        "videoTimeMs": "158000",
+                        "syncItemId": "timeline_view_sync_item0_23",
+                        "endTimeMs": "163056"
+                      },
+                      {
+                        "videoTimeMs": "163000",
+                        "syncItemId": "timeline_view_sync_item0_24",
+                        "endTimeMs": "171407"
+                      },
+                      {
+                        "videoTimeMs": "171000",
+                        "syncItemId": "timeline_view_sync_item0_25",
+                        "endTimeMs": "178751"
+                      }
+                    ]
+                  },
+                  {
+                    "sectionId": "timeline_view_section1",
+                    "timedSyncDataList": [
+                      {
+                        "videoTimeMs": "176000",
+                        "syncItemId": "timeline_view_sync_item1_0"
+                      },
+                      {
+                        "videoTimeMs": "178000",
+                        "syncItemId": "timeline_view_sync_item1_1",
+                        "endTimeMs": "184278"
+                      },
+                      {
+                        "videoTimeMs": "184000",
+                        "syncItemId": "timeline_view_sync_item1_2",
+                        "endTimeMs": "191298"
+                      },
+                      {
+                        "videoTimeMs": "191000",
+                        "syncItemId": "timeline_view_sync_item1_3",
+                        "endTimeMs": "194893"
+                      },
+                      {
+                        "videoTimeMs": "194000",
+                        "syncItemId": "timeline_view_sync_item1_4",
+                        "endTimeMs": "200933"
+                      },
+                      {
+                        "videoTimeMs": "201000",
+                        "syncItemId": "timeline_view_sync_item1_5",
+                        "endTimeMs": "210483"
+                      },
+                      {
+                        "videoTimeMs": "210000",
+                        "syncItemId": "timeline_view_sync_item1_6",
+                        "endTimeMs": "216269"
+                      },
+                      {
+                        "videoTimeMs": "216000",
+                        "syncItemId": "timeline_view_sync_item1_7",
+                        "endTimeMs": "223046"
+                      },
+                      {
+                        "videoTimeMs": "223000",
+                        "syncItemId": "timeline_view_sync_item1_8",
+                        "endTimeMs": "229639"
+                      },
+                      {
+                        "videoTimeMs": "230000",
+                        "syncItemId": "timeline_view_sync_item1_9",
+                        "endTimeMs": "237277"
+                      },
+                      {
+                        "videoTimeMs": "237000",
+                        "syncItemId": "timeline_view_sync_item1_10",
+                        "endTimeMs": "244978"
+                      },
+                      {
+                        "videoTimeMs": "245000",
+                        "syncItemId": "timeline_view_sync_item1_11",
+                        "endTimeMs": "249769"
+                      }
+                    ]
+                  },
+                  {
+                    "sectionId": "timeline_view_section2",
+                    "timedSyncDataList": [
+                      {
+                        "videoTimeMs": "249000",
+                        "syncItemId": "timeline_view_sync_item2_0"
+                      },
+                      {
+                        "videoTimeMs": "249000",
+                        "syncItemId": "timeline_view_sync_item2_1",
+                        "endTimeMs": "252415"
+                      },
+                      {
+                        "videoTimeMs": "252000",
+                        "syncItemId": "timeline_view_sync_item2_2",
+                        "endTimeMs": "260798"
+                      },
+                      {
+                        "videoTimeMs": "260000",
+                        "syncItemId": "timeline_view_sync_item2_3",
+                        "endTimeMs": "268018"
+                      },
+                      {
+                        "videoTimeMs": "268000",
+                        "syncItemId": "timeline_view_sync_item2_4",
+                        "endTimeMs": "276479"
+                      },
+                      {
+                        "videoTimeMs": "276000",
+                        "syncItemId": "timeline_view_sync_item2_5",
+                        "endTimeMs": "287059"
+                      },
+                      {
+                        "videoTimeMs": "287000",
+                        "syncItemId": "timeline_view_sync_item2_6",
+                        "endTimeMs": "294584"
+                      },
+                      {
+                        "videoTimeMs": "294000",
+                        "syncItemId": "timeline_view_sync_item2_7",
+                        "endTimeMs": "301694"
+                      },
+                      {
+                        "videoTimeMs": "303000",
+                        "syncItemId": "timeline_view_sync_item2_8",
+                        "endTimeMs": "309419"
+                      },
+                      {
+                        "videoTimeMs": "309000",
+                        "syncItemId": "timeline_view_sync_item2_9",
+                        "endTimeMs": "315699"
+                      },
+                      {
+                        "videoTimeMs": "316000",
+                        "syncItemId": "timeline_view_sync_item2_10",
+                        "endTimeMs": "319430"
+                      },
+                      {
+                        "videoTimeMs": "319000",
+                        "syncItemId": "timeline_view_sync_item2_11",
+                        "endTimeMs": "325446"
+                      },
+                      {
+                        "videoTimeMs": "325000",
+                        "syncItemId": "timeline_view_sync_item2_12",
+                        "endTimeMs": "332063"
+                      },
+                      {
+                        "videoTimeMs": "332000",
+                        "syncItemId": "timeline_view_sync_item2_13",
+                        "endTimeMs": "338903"
+                      },
+                      {
+                        "videoTimeMs": "338000",
+                        "syncItemId": "timeline_view_sync_item2_14",
+                        "endTimeMs": "345934"
+                      },
+                      {
+                        "videoTimeMs": "345000",
+                        "syncItemId": "timeline_view_sync_item2_15",
+                        "endTimeMs": "353679"
+                      },
+                      {
+                        "videoTimeMs": "353000",
+                        "syncItemId": "timeline_view_sync_item2_16",
+                        "endTimeMs": "361281"
+                      },
+                      {
+                        "videoTimeMs": "362000",
+                        "syncItemId": "timeline_view_sync_item2_17",
+                        "endTimeMs": "366801"
+                      },
+                      {
+                        "videoTimeMs": "366000",
+                        "syncItemId": "timeline_view_sync_item2_18",
+                        "endTimeMs": "374294"
+                      },
+                      {
+                        "videoTimeMs": "374000",
+                        "syncItemId": "timeline_view_sync_item2_19",
+                        "endTimeMs": "377536"
+                      },
+                      {
+                        "videoTimeMs": "377000",
+                        "syncItemId": "timeline_view_sync_item2_20",
+                        "endTimeMs": "385572"
+                      },
+                      {
+                        "videoTimeMs": "385000",
+                        "syncItemId": "timeline_view_sync_item2_21",
+                        "endTimeMs": "387485"
+                      },
+                      {
+                        "videoTimeMs": "388000",
+                        "syncItemId": "timeline_view_sync_item2_22",
+                        "endTimeMs": "399960"
+                      },
+                      {
+                        "videoTimeMs": "399000",
+                        "syncItemId": "timeline_view_sync_item2_23",
+                        "endTimeMs": "402263"
+                      },
+                      {
+                        "videoTimeMs": "402000",
+                        "syncItemId": "timeline_view_sync_item2_24",
+                        "endTimeMs": "410279"
+                      },
+                      {
+                        "videoTimeMs": "410000",
+                        "syncItemId": "timeline_view_sync_item2_25",
+                        "endTimeMs": "416030"
+                      },
+                      {
+                        "videoTimeMs": "416000",
+                        "syncItemId": "timeline_view_sync_item2_26",
+                        "endTimeMs": "426196"
+                      },
+                      {
+                        "videoTimeMs": "426000",
+                        "syncItemId": "timeline_view_sync_item2_27",
+                        "endTimeMs": "437101"
+                      }
+                    ]
+                  },
+                  {
+                    "sectionId": "timeline_view_section3",
+                    "timedSyncDataList": [
+                      {
+                        "videoTimeMs": "436000",
+                        "syncItemId": "timeline_view_sync_item3_0"
+                      },
+                      {
+                        "videoTimeMs": "437000",
+                        "syncItemId": "timeline_view_sync_item3_1",
+                        "endTimeMs": "445394"
+                      },
+                      {
+                        "videoTimeMs": "445000",
+                        "syncItemId": "timeline_view_sync_item3_2",
+                        "endTimeMs": "448967"
+                      },
+                      {
+                        "videoTimeMs": "448000",
+                        "syncItemId": "timeline_view_sync_item3_3",
+                        "endTimeMs": "459246"
+                      },
+                      {
+                        "videoTimeMs": "459000",
+                        "syncItemId": "timeline_view_sync_item3_4",
+                        "endTimeMs": "467776"
+                      },
+                      {
+                        "videoTimeMs": "467000",
+                        "syncItemId": "timeline_view_sync_item3_5",
+                        "endTimeMs": "471972"
+                      },
+                      {
+                        "videoTimeMs": "471000",
+                        "syncItemId": "timeline_view_sync_item3_6",
+                        "endTimeMs": "481889"
+                      },
+                      {
+                        "videoTimeMs": "481000",
+                        "syncItemId": "timeline_view_sync_item3_7",
+                        "endTimeMs": "488965"
+                      },
+                      {
+                        "videoTimeMs": "488000",
+                        "syncItemId": "timeline_view_sync_item3_8",
+                        "endTimeMs": "492794"
+                      },
+                      {
+                        "videoTimeMs": "492000",
+                        "syncItemId": "timeline_view_sync_item3_9",
+                        "endTimeMs": "500511"
+                      },
+                      {
+                        "videoTimeMs": "504000",
+                        "syncItemId": "timeline_view_sync_item3_10",
+                        "endTimeMs": "512069"
+                      },
+                      {
+                        "videoTimeMs": "512000",
+                        "syncItemId": "timeline_view_sync_item3_11",
+                        "endTimeMs": "515342"
+                      },
+                      {
+                        "videoTimeMs": "515000",
+                        "syncItemId": "timeline_view_sync_item3_12",
+                        "endTimeMs": "524106"
+                      },
+                      {
+                        "videoTimeMs": "524000",
+                        "syncItemId": "timeline_view_sync_item3_13",
+                        "endTimeMs": "536634"
+                      },
+                      {
+                        "videoTimeMs": "536000",
+                        "syncItemId": "timeline_view_sync_item3_14",
+                        "endTimeMs": "547619"
+                      },
+                      {
+                        "videoTimeMs": "547000",
+                        "syncItemId": "timeline_view_sync_item3_15",
+                        "endTimeMs": "553259"
+                      },
+                      {
+                        "videoTimeMs": "553000",
+                        "syncItemId": "timeline_view_sync_item3_16",
+                        "endTimeMs": "562650"
+                      },
+                      {
+                        "videoTimeMs": "562000",
+                        "syncItemId": "timeline_view_sync_item3_17",
+                        "endTimeMs": "571794"
+                      },
+                      {
+                        "videoTimeMs": "571000",
+                        "syncItemId": "timeline_view_sync_item3_18",
+                        "endTimeMs": "577331"
+                      },
+                      {
+                        "videoTimeMs": "577000",
+                        "syncItemId": "timeline_view_sync_item3_19",
+                        "endTimeMs": "585506"
+                      },
+                      {
+                        "videoTimeMs": "585000",
+                        "syncItemId": "timeline_view_sync_item3_20",
+                        "endTimeMs": "595289"
+                      },
+                      {
+                        "videoTimeMs": "596000",
+                        "syncItemId": "timeline_view_sync_item3_21",
+                        "endTimeMs": "605521"
+                      }
+                    ]
+                  },
+                  {
+                    "sectionId": "timeline_view_section4",
+                    "timedSyncDataList": [
+                      {
+                        "videoTimeMs": "599000",
+                        "syncItemId": "timeline_view_sync_item4_0"
+                      },
+                      {
+                        "videoTimeMs": "605000",
+                        "syncItemId": "timeline_view_sync_item4_1",
+                        "endTimeMs": "612602"
+                      },
+                      {
+                        "videoTimeMs": "612000",
+                        "syncItemId": "timeline_view_sync_item4_2",
+                        "endTimeMs": "619342"
+                      },
+                      {
+                        "videoTimeMs": "619000",
+                        "syncItemId": "timeline_view_sync_item4_3",
+                        "endTimeMs": "624678"
+                      },
+                      {
+                        "videoTimeMs": "624000",
+                        "syncItemId": "timeline_view_sync_item4_4",
+                        "endTimeMs": "630991"
+                      },
+                      {
+                        "videoTimeMs": "631000",
+                        "syncItemId": "timeline_view_sync_item4_5",
+                        "endTimeMs": "636963"
+                      },
+                      {
+                        "videoTimeMs": "636000",
+                        "syncItemId": "timeline_view_sync_item4_6",
+                        "endTimeMs": "644910"
+                      },
+                      {
+                        "videoTimeMs": "646000",
+                        "syncItemId": "timeline_view_sync_item4_7",
+                        "endTimeMs": "655514"
+                      },
+                      {
+                        "videoTimeMs": "655000",
+                        "syncItemId": "timeline_view_sync_item4_8",
+                        "endTimeMs": "658836"
+                      },
+                      {
+                        "videoTimeMs": "659000",
+                        "syncItemId": "timeline_view_sync_item4_9",
+                        "endTimeMs": "663996"
+                      },
+                      {
+                        "videoTimeMs": "664000",
+                        "syncItemId": "timeline_view_sync_item4_10",
+                        "endTimeMs": "670204"
+                      },
+                      {
+                        "videoTimeMs": "670000",
+                        "syncItemId": "timeline_view_sync_item4_11",
+                        "endTimeMs": "674793"
+                      },
+                      {
+                        "videoTimeMs": "674000",
+                        "syncItemId": "timeline_view_sync_item4_12",
+                        "endTimeMs": "683493"
+                      },
+                      {
+                        "videoTimeMs": "683000",
+                        "syncItemId": "timeline_view_sync_item4_13",
+                        "endTimeMs": "687411"
+                      },
+                      {
+                        "videoTimeMs": "687000",
+                        "syncItemId": "timeline_view_sync_item4_14",
+                        "endTimeMs": "695431"
+                      },
+                      {
+                        "videoTimeMs": "695000",
+                        "syncItemId": "timeline_view_sync_item4_15",
+                        "endTimeMs": "699564"
+                      },
+                      {
+                        "videoTimeMs": "699000",
+                        "syncItemId": "timeline_view_sync_item4_16",
+                        "endTimeMs": "706645"
+                      },
+                      {
+                        "videoTimeMs": "706000",
+                        "syncItemId": "timeline_view_sync_item4_17",
+                        "endTimeMs": "711121"
+                      },
+                      {
+                        "videoTimeMs": "711000",
+                        "syncItemId": "timeline_view_sync_item4_18",
+                        "endTimeMs": "717083"
+                      },
+                      {
+                        "videoTimeMs": "717000",
+                        "syncItemId": "timeline_view_sync_item4_19",
+                        "endTimeMs": "726723"
+                      },
+                      {
+                        "videoTimeMs": "726000",
+                        "syncItemId": "timeline_view_sync_item4_20",
+                        "endTimeMs": "729850"
+                      },
+                      {
+                        "videoTimeMs": "730000",
+                        "syncItemId": "timeline_view_sync_item4_21",
+                        "endTimeMs": "735729"
+                      },
+                      {
+                        "videoTimeMs": "736000",
+                        "syncItemId": "timeline_view_sync_item4_22",
+                        "endTimeMs": "744742"
+                      },
+                      {
+                        "videoTimeMs": "744000",
+                        "syncItemId": "timeline_view_sync_item4_23",
+                        "endTimeMs": "750250"
+                      },
+                      {
+                        "videoTimeMs": "750000",
+                        "syncItemId": "timeline_view_sync_item4_24",
+                        "endTimeMs": "756689"
+                      }
+                    ]
+                  },
+                  {
+                    "sectionId": "timeline_view_section5",
+                    "timedSyncDataList": [
+                      {
+                        "videoTimeMs": "756000",
+                        "syncItemId": "timeline_view_sync_item5_0"
+                      },
+                      {
+                        "videoTimeMs": "756000",
+                        "syncItemId": "timeline_view_sync_item5_1",
+                        "endTimeMs": "765582"
+                      },
+                      {
+                        "videoTimeMs": "765000",
+                        "syncItemId": "timeline_view_sync_item5_2",
+                        "endTimeMs": "769215"
+                      },
+                      {
+                        "videoTimeMs": "769000",
+                        "syncItemId": "timeline_view_sync_item5_3",
+                        "endTimeMs": "778079"
+                      },
+                      {
+                        "videoTimeMs": "778000",
+                        "syncItemId": "timeline_view_sync_item5_4",
+                        "endTimeMs": "785281"
+                      },
+                      {
+                        "videoTimeMs": "785000",
+                        "syncItemId": "timeline_view_sync_item5_5",
+                        "endTimeMs": "792631"
+                      },
+                      {
+                        "videoTimeMs": "793000",
+                        "syncItemId": "timeline_view_sync_item5_6",
+                        "endTimeMs": "803739"
+                      },
+                      {
+                        "videoTimeMs": "804000",
+                        "syncItemId": "timeline_view_sync_item5_7",
+                        "endTimeMs": "811379"
+                      },
+                      {
+                        "videoTimeMs": "812000",
+                        "syncItemId": "timeline_view_sync_item5_8",
+                        "endTimeMs": "819947"
+                      },
+                      {
+                        "videoTimeMs": "820000",
+                        "syncItemId": "timeline_view_sync_item5_9",
+                        "endTimeMs": "828307"
+                      },
+                      {
+                        "videoTimeMs": "828000",
+                        "syncItemId": "timeline_view_sync_item5_10",
+                        "endTimeMs": "834602"
+                      },
+                      {
+                        "videoTimeMs": "834000",
+                        "syncItemId": "timeline_view_sync_item5_11",
+                        "endTimeMs": "842624"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "entityKey": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+          "type": "ENTITY_MUTATION_TYPE_REPLACE",
+          "payload": {
+            "markersEngagementPanelSyncEntity": {
+              "key": "EiZtb2Rlcm5fdHJhbnNjcmlwdF92aWV3X3N5bmNfZW50aXR5X2tleSDEASgB",
+              "panelId": "PAmodern_transcript_view",
+              "syncEnabled": true
+            }
+          }
+        }
+      ],
+      "timestamp": {
+        "seconds": "1795774396",
+        "nanos": 351784655
+      }
+    }
+  }
+}

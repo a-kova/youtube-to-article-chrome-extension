@@ -1,0 +1,15 @@
+{
+  "updateEngagementPanelContentCommand": {
+    "targetPanelIdentifier": {
+      "surface": "ENGAGEMENT_PANEL_SURFACE_WATCH",
+      "tag": "engagement-panel-timeline-view-consolidated"
+    },
+    "contentSourcePanelIdentifier": {
+      "surface": "ENGAGEMENT_PANEL_SURFACE_WATCH",
+      "tag": "PAmodern_transcript_view"
+    },
+    "globalConfiguration": {
+      "params": "qgkPCgtqTlFYQUM5SVZSdxgB"
+    }
+  }
+}

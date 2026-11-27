@@ -1,0 +1,498 @@
+{
+  "playabilityStatus": {
+    "status": "OK"
+  },
+  "videoDetails": {
+    "videoId": "arj7oStGLkU",
+    "title": "Inside the Mind of a Master Procrastinator | Tim Urban | TED",
+    "lengthSeconds": "844",
+    "keywords": [
+      "TED Talk",
+      "TED Talks",
+      "Tim Urban",
+      "procrastination",
+      "work",
+      "writing",
+      "productivity",
+      "Tim Urban TED",
+      "Tim Urban TED talk",
+      "tim urban procrastination",
+      "tim urban procrastination ted talk",
+      "ted talk procrastination",
+      "ted talks motivation"
+    ],
+    "channelId": "UCAuUUnT6oDeKwE6v1NGQxug",
+    "isOwnerViewing": false,
+    "shortDescription": "Tim Urban knows that procrastination doesn't make sense, but he's never been able to shake his habit of waiting until the last minute to get things done. In this hilarious and insightful talk, Urban takes us on a journey through YouTube binges, Wikipedia rabbit holes and bouts of staring out the window -- and encourages us to think harder about what we're really procrastinating on, before we run out of time.\n\nFor more from Tim Urban, visit Wait But Why: http://www.waitbutwhy.com/\n\nVisit http://TED.com to get our entire library of TED Talks, transcripts, translations, personalized talk recommen",
+    "isCrawlable": true,
+    "allowRatings": true,
+    "viewCount": "62306953",
+    "author": "TED",
+    "isPrivate": false,
+    "isUnpluggedCorpus": false,
+    "isLiveContent": false,
+    "isTvfilmVideo": false
+  },
+  "captions": {
+    "playerCaptionsTracklistRenderer": {
+      "captionTracks": [
+        {
+          "name": {
+            "simpleText": "Arabic"
+          },
+          "vssId": ".ar",
+          "languageCode": "ar",
+          "rtl": true,
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Armenian"
+          },
+          "vssId": ".hy",
+          "languageCode": "hy",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Bulgarian"
+          },
+          "vssId": ".bg",
+          "languageCode": "bg",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Burmese"
+          },
+          "vssId": ".my",
+          "languageCode": "my",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Catalan"
+          },
+          "vssId": ".ca",
+          "languageCode": "ca",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Central Kurdish"
+          },
+          "vssId": ".ckb",
+          "languageCode": "ckb",
+          "rtl": true,
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Chinese (China)"
+          },
+          "vssId": ".zh-CN",
+          "languageCode": "zh-CN",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Chinese (Taiwan)"
+          },
+          "vssId": ".zh-TW",
+          "languageCode": "zh-TW",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Croatian"
+          },
+          "vssId": ".hr",
+          "languageCode": "hr",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Czech"
+          },
+          "vssId": ".cs",
+          "languageCode": "cs",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Danish"
+          },
+          "vssId": ".da",
+          "languageCode": "da",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Dutch"
+          },
+          "vssId": ".nl",
+          "languageCode": "nl",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "English"
+          },
+          "vssId": ".en",
+          "languageCode": "en",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "English (auto-generated)"
+          },
+          "vssId": "a.en",
+          "languageCode": "en",
+          "kind": "asr",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Estonian"
+          },
+          "vssId": ".et",
+          "languageCode": "et",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Finnish"
+          },
+          "vssId": ".fi",
+          "languageCode": "fi",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "French"
+          },
+          "vssId": ".fr",
+          "languageCode": "fr",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "French (Canada)"
+          },
+          "vssId": ".fr-CA",
+          "languageCode": "fr-CA",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Galician"
+          },
+          "vssId": ".gl",
+          "languageCode": "gl",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "German"
+          },
+          "vssId": ".de",
+          "languageCode": "de",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Greek"
+          },
+          "vssId": ".el",
+          "languageCode": "el",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Hebrew"
+          },
+          "vssId": ".iw",
+          "languageCode": "iw",
+          "rtl": true,
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Hindi"
+          },
+          "vssId": ".hi",
+          "languageCode": "hi",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Hungarian"
+          },
+          "vssId": ".hu",
+          "languageCode": "hu",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Indonesian"
+          },
+          "vssId": ".id",
+          "languageCode": "id",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Italian"
+          },
+          "vssId": ".it",
+          "languageCode": "it",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Japanese"
+          },
+          "vssId": ".ja",
+          "languageCode": "ja",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Korean"
+          },
+          "vssId": ".ko",
+          "languageCode": "ko",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Kurdish"
+          },
+          "vssId": ".ku",
+          "languageCode": "ku",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Latvian"
+          },
+          "vssId": ".lv",
+          "languageCode": "lv",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Lithuanian"
+          },
+          "vssId": ".lt",
+          "languageCode": "lt",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Marathi"
+          },
+          "vssId": ".mr",
+          "languageCode": "mr",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Mongolian"
+          },
+          "vssId": ".mn",
+          "languageCode": "mn",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Nepali"
+          },
+          "vssId": ".ne",
+          "languageCode": "ne",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Persian"
+          },
+          "vssId": ".fa",
+          "languageCode": "fa",
+          "rtl": true,
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Polish"
+          },
+          "vssId": ".pl",
+          "languageCode": "pl",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Portuguese (Brazil)"
+          },
+          "vssId": ".pt-BR",
+          "languageCode": "pt-BR",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Portuguese (Portugal)"
+          },
+          "vssId": ".pt-PT",
+          "languageCode": "pt-PT",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Romanian"
+          },
+          "vssId": ".ro",
+          "languageCode": "ro",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Russian"
+          },
+          "vssId": ".ru",
+          "languageCode": "ru",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Serbian"
+          },
+          "vssId": ".sr",
+          "languageCode": "sr",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Slovenian"
+          },
+          "vssId": ".sl",
+          "languageCode": "sl",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Spanish"
+          },
+          "vssId": ".es",
+          "languageCode": "es",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Swedish"
+          },
+          "vssId": ".sv",
+          "languageCode": "sv",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Thai"
+          },
+          "vssId": ".th",
+          "languageCode": "th",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Turkish"
+          },
+          "vssId": ".tr",
+          "languageCode": "tr",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Ukrainian"
+          },
+          "vssId": ".uk",
+          "languageCode": "uk",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Urdu"
+          },
+          "vssId": ".ur",
+          "languageCode": "ur",
+          "rtl": true,
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Uzbek"
+          },
+          "vssId": ".uz",
+          "languageCode": "uz",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "name": {
+            "simpleText": "Vietnamese"
+          },
+          "vssId": ".vi",
+          "languageCode": "vi",
+          "isTranslatable": true,
+          "trackName": ""
+        }
+      ]
+    }
+  }
+}
